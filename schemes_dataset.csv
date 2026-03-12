@@ -1,0 +1,101 @@
+domain,schemeName,year,detail,benefitCount,schemeUsers
+Health,Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana,2018,"Provides ₹5 lakh health insurance per family per year for poor and vulnerable sections.",500000000,Low-income Families
+Agriculture,Pradhan Mantri Kisan Samman Nidhi (PM-KISAN),2019,"Provides ₹6,000 per year in three installments to small and marginal farmers.",120000000,Small and Marginal Farmers
+Housing,Pradhan Mantri Awas Yojana - Urban (PMAY-U),2015,"Aims to provide affordable housing to urban poor with a target of building 20 million houses by 2022.",20000000,Urban Poor
+Housing,Pradhan Mantri Awas Yojana - Gramin (PMAY-G),2016,"Provides housing for the rural poor with a target of building 29.5 million houses by 2022.",29500000,Rural Poor
+Employment,Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA),2006,"Guarantees 100 days of wage employment per year to rural households.",150000000,Rural Households
+Finance,Pradhan Mantri Jan Dhan Yojana (PMJDY),2014,"Aims to provide universal access to banking facilities with at least one basic banking account for every household.",460000000,Unbanked Individuals
+Insurance,Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY),2015,"Provides life insurance cover of ₹2 lakh to people aged 18-50 years at a premium of ₹330 per annum.",30000000,Individuals aged 18-50
+Insurance,Pradhan Mantri Suraksha Bima Yojana (PMSBY),2015,"Provides accidental death and disability cover of ₹2 lakh to people aged 18-70 years at a premium of ₹12 per annum.",22000000,Individuals aged 18-70
+Agriculture,Pradhan Mantri Fasal Bima Yojana (PMFBY),2016,"Provides crop insurance to farmers against natural calamities, pests & diseases.",50000000,Farmers
+Skill Development,Pradhan Mantri Kaushal Vikas Yojana (PMKVY),2015,"Provides skill training to youth to enhance employability.",10000000,Unemployed Youth
+Women Welfare,Beti Bachao Beti Padhao,2015,"Promotes education and welfare of the girl child.",80000000,Girls and Parents
+Education,Sarva Shiksha Abhiyan,2001,"Universalization of elementary education in a time-bound manner.",100000000,Children aged 6-14
+Entrepreneurship,StartUp India,2016,"Supports startups through funding, mentorship and regulatory benefits.",5000000,Young Entrepreneurs
+Entrepreneurship,StandUp India,2016,"Promotes entrepreneurship among SC/ST and women.",3000000,SC/ST and Women Entrepreneurs
+Finance,Digital Bharat Nidhi,2018,"Supports digital infrastructure and financial inclusion.",75000000,Digital Users
+Women Welfare,Ujjwala Yojana,2016,"Provides LPG connections to women from BPL households.",90000000,Rural Women
+Health,Rashtriya Swasthya Bima Yojana,2008,"Provides health insurance to BPL families.",37000000,Low-income Families
+Skill Development,Rural Skill India Mission,2017,"Provides skill development programs for rural youth.",12000000,Rural Youth
+Agriculture,Kisan Credit Card Scheme,1998,"Provides short term credit to farmers for crops and equipment.",60000000,Farmers
+Housing,Affordable Rental Housing Scheme,2020,"Provides rental housing for migrant workers and urban poor.",15000000,Migrant Workers
+Education,Mid-Day Meal Scheme,1995,"Provides free lunch to students in government schools.",110000000,School Children
+Health,Janani Suraksha Yojana,2005,"Promotes institutional delivery among pregnant women.",40000000,Pregnant Women
+Finance,Sukanya Samriddhi Yojana,2015,"Savings scheme for girl child with tax benefits.",20000000,Girls and Parents
+Insurance,Atal Pension Yojana,2015,"Provides pension for unorganized sector workers after retirement.",30000000,Unorganized Sector Workers
+Health,National Nutrition Mission,2018,"Improves nutritional outcomes for children, pregnant women, and lactating mothers.",50000000,Children and Women
+Employment,Deen Dayal Upadhyaya Grameen Kaushalya Yojana,2014,"Enhances employability of rural youth through skill training.",8000000,Rural Youth
+Women Welfare,Maternity Benefit Program,2017,"Provides financial aid for pregnant women for wage loss.",10000000,Pregnant Women
+Entrepreneurship,MUDRA Yojana,2015,"Offers loans up to ₹10 lakhs to small businesses.",60000000,Micro Enterprises
+Finance,Post Office Savings Scheme,1873,"Secure savings plan with attractive interest rates.",90000000,Rural Depositors
+Skill Development,Nai Roshni Scheme,2012,"Empowers minority women through leadership development.",3000000,Minority Women
+Agriculture,Rashtriya Krishi Vikas Yojana,2007,"Supports agriculture development through planning and investment.",40000000,Farmers
+Employment,National Apprenticeship Promotion Scheme,2016,"Provides training and stipends to apprentices.",7000000,Skilled Youth
+Insurance,Fishermen Group Accident Insurance Scheme,2007,"Accident insurance for active fishermen.",2000000,Fishermen
+Women Welfare,Working Women Hostel Scheme,2008,"Provides safe accommodation to working women.",1000000,Working Women
+Education,PM eVIDYA,2020,"Unified platform for digital learning during and after the pandemic.",85000000,Students and Teachers
+Housing,CLSS - Credit Linked Subsidy Scheme,2016,"Interest subsidy for housing loans under PMAY.",18000000,Low-income Home Buyers
+Skill Development,Seekho aur Kamao,2013,"Skill development for minorities to improve employability.",1500000,Minority Youth
+Health,Nikshay Poshan Yojana,2018,"Nutritional support to TB patients.",5000000,TB Patients
+Finance,Pradhan Mantri Vaya Vandana Yojana,2017,"Pension scheme for senior citizens.",4000000,Seniors Aged 60+
+Agriculture,Soil Health Card Scheme,2015,"Provides farmers with soil health reports and suggestions.",25000000,Farmers
+Women Welfare,One Stop Centre Scheme,2015,"Provides support to women affected by violence.",7000000,Women in Crisis
+Employment,Prime Minister's Employment Generation Programme,2008,"Generates self-employment through micro-enterprises.",5000000,Micro-Entrepreneurs
+Insurance,Varishtha Pension Bima Yojana,2014,"Pension scheme for senior citizens with assured return.",3000000,Senior Citizens
+Entrepreneurship,Coir Udyami Yojana,2014,"Promotes coir industry through subsidy and support.",1000000,Coir Workers
+Education,National Means-cum-Merit Scholarship,2008,"Encourages economically weaker students to continue education.",6000000,Meritorious Students
+Health,Indradhanush Immunization Program,2014,"Immunization program for children under two years.",45000000,Infants
+Finance,Kisan Vikas Patra,1988,"Small savings scheme with guaranteed returns.",55000000,Small Investors
+Insurance,Aam Aadmi Bima Yojana,2007,"Life insurance for rural landless households.",25000000,Rural Poor
+Skill Development,Youth Employment Scheme,2020,"Trains youth in modern job-ready skills.",3500000,Job Seekers
+Housing,Shahari Garib Awas Yojana,2017,"Urban housing support for economically weaker sections.",17000000,Urban Low-income Families
+Education,Operation Blackboard,1987,"Improves primary school infrastructure and learning material.",20000000,Primary School Students
+Employment,Skill India Mission,2015,"Aims to train over 40 crore people in India in different skills by 2022.",400000000,Working Age Youth
+Agriculture,Per Drop More Crop,2015,"Promotes efficient water usage through micro-irrigation.",12000000,Farmers
+Finance,National Pension System (NPS),2004,"Voluntary retirement savings scheme for all citizens.",25000000,Employees & Self-employed
+Women Welfare,Support to Training and Employment Program (STEP),1986,"Provides skills training to women for employment and income generation.",1500000,Women Above 16
+Health,Mission Indradhanush 2.0,2019,"Focuses on achieving full immunization coverage for children and pregnant women.",20000000,Children & Mothers
+Insurance,Employees’ State Insurance Scheme,1952,"Provides social security and health insurance for workers.",130000000,Factory Workers
+Housing,National Urban Housing Fund,2018,"Supports urban housing construction and subsidy schemes.",30000000,Urban Poor
+Skill Development,Green Skill Development Programme,2017,"Trains youth in environmental and sustainable job roles.",1200000,Environment Sector Trainees
+Agriculture,National Food Security Mission,2007,"Improves production of rice, wheat, pulses, and coarse cereals.",80000000,Farmers
+Employment,Nationwide Rozgar Mela,2022,"Recruitment drive to provide job opportunities to youth.",1000000,Job Seekers
+Finance,Pradhan Mantri Shram Yogi Maandhan,2019,"Pension for unorganised workers earning less than ₹15,000 per month.",10000000,Unorganized Workers
+Women Welfare,Swadhar Greh Scheme,2016,"Supports women in difficult circumstances with shelter and rehabilitation.",800000,Women in Need
+Health,National Digital Health Mission,2020,"Aims to digitize health records and improve healthcare delivery.",50000000,General Public
+Insurance,Universal Health Insurance Scheme,2003,"Provides reimbursement of hospitalization expenses to BPL families.",6000000,BPL Families
+Agriculture,Paramparagat Krishi Vikas Yojana (PKVY),2015,"Promotes organic farming through participatory guarantee system.",1000000,Organic Farmers
+Education,NISHTHA Training Program,2019,"Capacity building program for school teachers and principals.",9000000,School Educators
+Skill Development,Northeast Skill Development Program,2018,"Provides training and job placement support in Northeast India.",700000,Northeast Youth
+Finance,Stand-Up Mitra Scheme,2016,"Offers bank loans between ₹10 lakh to ₹1 crore to SC/ST and women entrepreneurs.",4000000,Women/SC/ST Entrepreneurs
+Employment,Rural Self Employment Training Institutes (RSETI),2008,"Provides free training and support to unemployed rural youth.",1000000,Rural Youth
+Health,LaQshya Initiative,2017,"Improves quality of care in labor rooms and maternity operations.",12000000,Pregnant Women
+Women Welfare,National Creche Scheme,2017,"Provides daycare services for children (0-6 yrs) of working mothers.",3000000,Working Women
+Education,Samagra Shiksha Abhiyan,2018,"Integrated scheme for school education from pre-school to class 12.",120000000,Students
+Agriculture,National Mission on Edible Oils – Oil Palm (NMEO-OP),2021,"Promotes oil palm cultivation for self-reliance in edible oils.",2500000,Farmers
+Finance,Gold Monetisation Scheme,2015,"Earn interest on idle gold through banks.",200000,Gold Holders
+Insurance,Rashtriya Swasthya Bima Yojana Plus,2018,"Health cover with extended benefits for vulnerable workers.",4500000,Informal Sector
+Employment,Garib Kalyan Rojgar Abhiyaan,2020,"Boosts livelihood opportunities in rural areas for migrant workers.",10000000,Migrant Workers
+Skill Development,Digital Saksharta Abhiyan (DISHA),2014,"Promotes IT literacy in rural India.",7000000,Rural Citizens
+Women Welfare,SABLA Scheme,2010,"Empowers adolescent girls through nutrition and life skills.",8000000,Teenage Girls
+Agriculture,Dairy Entrepreneurship Development Scheme,2010,"Supports modern dairy farming and milk production.",3000000,Dairy Farmers
+Health,Tuberculosis Elimination Programme,2020,"Targets to eliminate TB by 2025 through screening and treatment.",30000000,TB Patients
+Insurance,PMSBY Plus,2021,"Enhanced accidental insurance cover with digital claim process.",15000000,Rural Citizens
+Housing,Light House Projects under GHTC,2020,"Promotes innovative construction for mass housing.",6000000,Urban Poor
+Education,Digital India e-Learning Platform,2015,"Provides digital resources and online courses to students and teachers.",90000000,Students & Educators
+Finance,BHIM Incentive Scheme,2017,"Promotes digital transactions using the BHIM app.",35000000,Digital Users
+Employment,Yuva Sahakar Scheme,2018,"Encourages youth-led cooperatives with financial support.",800000,Young Entrepreneurs
+Skill Development,SANKALP Scheme,2017,"Improves institutional mechanisms for skill development and entrepreneurship.",12000000,Youth
+Agriculture,Krishi UDAN Scheme,2020,"Boosts agricultural exports by air.",1500000,Agribusinesses
+Women Welfare,National Women Entrepreneurship Program,2019,"Encourages women to launch startups with mentorship and funding.",5000000,Women Entrepreneurs
+Health,Telemedicine Service – eSanjeevani,2020,"Online health consultation platform for citizens.",20000000,Patients
+Insurance,Digital Crop Insurance Portal,2019,"Transparent crop insurance claim processing through digital means.",12000000,Farmers
+Housing,Rental Housing Complex Scheme,2020,"Rental solutions for urban migrant workers.",5000000,Migrants & Urban Poor
+Education,SWAYAM Platform,2017,"Online learning portal for free certification courses.",25000000,College Students
+Finance,Jan Suraksha Bundle,2015,"Bundle of PMJJBY, PMSBY, and APY for low-cost security.",18000000,Low-income Groups
+Skill Development,Pradhan Mantri Kaushal Kendra,2017,"State-of-art model training centers across India.",5000000,Job Seekers
+Agriculture,E-NAM (National Agriculture Market),2016,"Unified online agri-market platform for better price discovery.",22000000,Farmers
+Employment,Urban Wage Employment Initiative,2021,"Temporary employment generation in urban areas during COVID-19.",4000000,Urban Workers
+Women Welfare,Women Helpline Scheme,2015,"24x7 emergency response to women affected by violence.",1500000,Women in Distress
+Health,Ayushman CAPF,2021,"Extends PM-JAY benefits to CAPF personnel and families.",10000000,CAPF Personnel
+Insurance,Pradhan Mantri Bima Yojana for Fishermen,2021,"Provides coverage for marine and inland fishermen.",3000000,Fishing Community
